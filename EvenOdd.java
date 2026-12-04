@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 public class EvenOdd {
 	public static void main(String[] args) {
+		//Test 
 		Scanner sc = new Scanner(System.in);
 		System.out.println("Enter a Number ");
 		int a = sc.nextInt();
